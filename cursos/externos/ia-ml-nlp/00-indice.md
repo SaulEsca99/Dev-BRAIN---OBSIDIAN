@@ -77,6 +77,21 @@ IA (Inteligencia Artificial)
 |--------|------------|
 | [[16-busqueda-grafos]] | BFS, DFS, A*, aplicaciones en NLP |
 
+### 🟤 Módulo 9 — Datasets de imágenes (guía práctica)
+| Apunte | Descripción |
+|:-------|:------------|
+| [[00-guia-datasets-imagenes]] | Índice, orden de lectura, resumen de una página y lista de verificación |
+| [[D01-que-es-un-dataset-de-imagenes]] | Muestra, etiqueta, tensor; qué hay dentro de un dataset descargado |
+| [[D02-diseno-del-problema-y-clases]] | Clases, micro vs macroexpresión, tamaño de muestra, ética |
+| [[D03-captura-y-etiquetado]] | fps, onset/apex/offset, kappa de Cohen, ruido de etiquetas |
+| [[D04-particion-de-datos]] | Train/val/test, fuga por sujeto, LOSO |
+| [[D05-preprocesamiento]] | Detección, alineación, normalización, flujo óptico |
+| [[D06-desbalance-y-aumento-de-datos]] | Pesos por clase, muestreo ponderado, pérdida focal, aumento |
+| [[D07-evaluacion]] | Matriz de confusión, UAR, UF1, bootstrap por sujeto |
+| [[D08-organizacion-en-disco]] | Estructuras de carpetas, manifiesto CSV, validación |
+| [[D09-como-python-carga-el-dataset]] | `Dataset`, `DataLoader`, `ImageFolder`, secuencias |
+| [[D10-proyecto-integrador]] | Pipeline completo ejecutable y paso a datos reales |
+
 ---
 
 ## 🔗 Repositorios conectados
